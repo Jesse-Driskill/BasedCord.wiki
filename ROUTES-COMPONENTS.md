@@ -13,8 +13,8 @@
   + `MessageIndex`
     + `MessageIndexItem`
 + `/messages/new`
-  + `PostForm`
+  + `MessageForm`
 + `/messages/:messageId`
-  + `PostShow`
+  + `MessageShow`
 + `/message/:messageId/edit`
-  + `PostForm`
+  + `MessageForm`
