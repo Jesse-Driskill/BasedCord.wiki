@@ -4,4 +4,4 @@ Based Cord
 * [SCHEMA](https://github.com/Jesse-Driskill/BasedCord/wiki/Schema)
 * [SAMPLE STATE](https://github.com/Jesse-Driskill/BasedCord/wiki/SAMPLE-STATE)
 * [FRONTEND ROUTES AND COMPONENTS](https://github.com/Jesse-Driskill/BasedCord/wiki/ROUTES-COMPONENTS)
-* BACKEND ROUTES
+* [BACKEND ROUTES](https://github.com/Jesse-Driskill/BasedCord/wiki/BACKEND)
