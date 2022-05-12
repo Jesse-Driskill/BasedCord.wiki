@@ -19,6 +19,6 @@
   + `ServerForm`
 + `servers/:serverId`
   + `ChannelIndex`
-   + `ChannelIndexItem`
-    + `MessageIndex`
-     + `MessageIndexItem`
+     + `ChannelIndexItem`
+        + `MessageIndex`
+           + `MessageIndexItem`
