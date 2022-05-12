@@ -4,16 +4,26 @@
    * Users can't use the app without logging in
 
 2. Messages
-   * Users can send messages
-   * Users can react to messages
+   * Users can send direct messages to each other
+   * Users can react to messages (bonus)
    * Users can include links and files in their messages
 
-3. Feed
-   * Posts displayed in chronological order with the most recent being at the bottom
+3. Servers
+   * Users can create servers
+   * Users can join existing servers
 
-4. Friends
+4. Channels
+   * Channels can be created within servers
+   * Users can send messages in channels
+
+5. Friends
    * Users can friend each other
    * Users can privately message each other
 
-5. Reactions
+
+
+BONUS: Reactions
    * Users can react to messages
+
+BONUS: Voice Chat
+   * Users will be able to communicate with each other using VOIP
