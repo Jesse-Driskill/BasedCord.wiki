@@ -5,9 +5,6 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-  + `MessageIndex`
-    + `MessageIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
   + `MessageIndex`
@@ -18,3 +15,10 @@
   + `MessageShow`
 + `/message/:messageId/edit`
   + `MessageForm`
++ `/servers/new`
+  + `ServerForm`
++ `servers/:serverId`
+  + `ChannelIndex`
+   + `ChannelIndexItem`
+    + `MessageIndex`
+     + `MessageIndexItem`
